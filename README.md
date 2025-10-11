@@ -17,6 +17,6 @@ Here are some ideas to get you started:
 ## 🏆 Open Source & Hacktoberfest
 [![An image of @kake's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/kake27)](https://holopin.io/@kake27)
 
-![Kake's GitHub stats](https://github-readme-stats.vercel.app/api?username=kake&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kake&layout=compact&theme=radical)
+![Kake's GitHub stats](https://github-readme-stats.vercel.app/api?username=kake27&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kake27&layout=compact&theme=radical)
 
