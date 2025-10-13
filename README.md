@@ -58,11 +58,13 @@ Lately, I’ve been exploring **scalable backend systems**, **AI-powered applica
 ### 📊 GitHub Stats
 ---
 <p align="center">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kake27&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0c1016" height="200em" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kake27&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0c1016" height="200em" />
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=kake27&theme=chartreuse-dark&hide_border=true&background=0c1016" />
+</p>
 </p>
 
 ---
