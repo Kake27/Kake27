@@ -1,6 +1,6 @@
 ## Hey there, I am Ayoosh 👋
 
-I am a **Junior Year** student at **IIT (BHU), Varanasi**, with a passion for building project that blend **AI** and **web tech**.  
+I am a **Final Year** student at **IIT (BHU), Varanasi**, with a passion for building project that blend **AI** and **web tech**.  
 Lately, I’ve been exploring **scalable backend systems**, **AI-powered applications**, and contributing to **open-source projects**. 🚀  
 
 
